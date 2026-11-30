@@ -394,7 +394,22 @@
       "format": "BO3",
       "status": "finished",
       "statusSource": "provider-confirmed",
-      "maps": [],
+      "maps": [
+        {
+          "id": "cs2-match-2400569-map-1",
+          "name": "Dust2",
+          "team1Score": 11,
+          "team2Score": 13,
+          "statsEligible": true
+        },
+        {
+          "id": "cs2-match-2400569-map-2",
+          "name": "Cache",
+          "team1Score": 9,
+          "team2Score": 13,
+          "statsEligible": true
+        }
+      ],
       "players": [],
       "stage": "Swiss round 3",
       "observedAt": "2026-11-26T12:20:54.561Z",
@@ -3946,17 +3961,18 @@
       "maps": {
         "attempts": 1,
         "nextAt": 1796016226961,
-        "done": false
+        "done": true,
+        "unavailableReason": null
       }
     }
   },
   "scheduleAt": "2026-11-30T03:23:46.961Z",
   "recentAt": "2026-11-26T12:20:54.561Z",
   "backoffUntil": 0,
-  "providerUsed": 78,
+  "providerUsed": 79,
   "providerReset": 1797265087890,
   "warnings": [
     "Источник ограничивает список результатов: часть матчей за последние 7 дней может отсутствовать."
   ],
-  "updatedAt": "2026-11-30T03:23:49.854Z"
+  "updatedAt": "2026-11-30T03:23:57.384Z"
 }
