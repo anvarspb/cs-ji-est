@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T03:24:05.120Z",
+  "updatedAt": "2026-11-30T15:18:32.980Z",
   "matches": [
     {
       "id": "cs2-match-2400494",
@@ -420,8 +420,8 @@
           "kills": 9,
           "deaths": 8,
           "assists": 3,
-          "adr": null,
-          "rating": 1.23,
+          "adr": 86,
+          "rating": 1.2,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -432,8 +432,8 @@
           "kills": 9,
           "deaths": 10,
           "assists": 5,
-          "adr": null,
-          "rating": 1.15,
+          "adr": 68.3,
+          "rating": 1.08,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -444,8 +444,8 @@
           "kills": 10,
           "deaths": 7,
           "assists": 3,
-          "adr": null,
-          "rating": 1.32,
+          "adr": 77.4,
+          "rating": 1.24,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -456,8 +456,8 @@
           "kills": 11,
           "deaths": 5,
           "assists": 4,
-          "adr": null,
-          "rating": 1.48,
+          "adr": 82.1,
+          "rating": 1.33,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -468,8 +468,8 @@
           "kills": 8,
           "deaths": 13,
           "assists": 2,
-          "adr": null,
-          "rating": 0.9,
+          "adr": 92,
+          "rating": 1,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -480,7 +480,7 @@
           "kills": 8,
           "deaths": 11,
           "assists": 5,
-          "adr": null,
+          "adr": 83.2,
           "rating": 1.06,
           "ratingVersion": "cito_rating_1"
         },
@@ -492,8 +492,8 @@
           "kills": 5,
           "deaths": 10,
           "assists": 3,
-          "adr": null,
-          "rating": 1,
+          "adr": 60,
+          "rating": 0.97,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -504,8 +504,8 @@
           "kills": 15,
           "deaths": 9,
           "assists": 2,
-          "adr": null,
-          "rating": 1.34,
+          "adr": 106.2,
+          "rating": 1.31,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -516,8 +516,8 @@
           "kills": 6,
           "deaths": 9,
           "assists": 3,
-          "adr": null,
-          "rating": 1.08,
+          "adr": 75.6,
+          "rating": 1.05,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -528,8 +528,8 @@
           "kills": 9,
           "deaths": 8,
           "assists": 2,
-          "adr": null,
-          "rating": 1.22,
+          "adr": 71.5,
+          "rating": 1.15,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -540,8 +540,8 @@
           "kills": 7,
           "deaths": 6,
           "assists": 3,
-          "adr": null,
-          "rating": 1.28,
+          "adr": 70.7,
+          "rating": 1.17,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -552,8 +552,8 @@
           "kills": 11,
           "deaths": 6,
           "assists": 3,
-          "adr": null,
-          "rating": 1.41,
+          "adr": 102.9,
+          "rating": 1.36,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -564,8 +564,8 @@
           "kills": 7,
           "deaths": 7,
           "assists": 4,
-          "adr": null,
-          "rating": 1.23,
+          "adr": 47.9,
+          "rating": 1.06,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -576,8 +576,8 @@
           "kills": 14,
           "deaths": 8,
           "assists": 5,
-          "adr": null,
-          "rating": 1.42,
+          "adr": 79.1,
+          "rating": 1.28,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -588,8 +588,8 @@
           "kills": 14,
           "deaths": 3,
           "assists": 3,
-          "adr": null,
-          "rating": 1.7,
+          "adr": 101.9,
+          "rating": 1.55,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -600,8 +600,8 @@
           "kills": 4,
           "deaths": 11,
           "assists": 3,
-          "adr": null,
-          "rating": 0.87,
+          "adr": 65,
+          "rating": 0.86,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -612,8 +612,8 @@
           "kills": 4,
           "deaths": 9,
           "assists": 2,
-          "adr": null,
-          "rating": 0.97,
+          "adr": 73.8,
+          "rating": 0.98,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -624,8 +624,8 @@
           "kills": 8,
           "deaths": 9,
           "assists": 2,
-          "adr": null,
-          "rating": 1.11,
+          "adr": 73.4,
+          "rating": 1.05,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -636,8 +636,8 @@
           "kills": 5,
           "deaths": 13,
           "assists": 0,
-          "adr": null,
-          "rating": 0.73,
+          "adr": 50.5,
+          "rating": 0.74,
           "ratingVersion": "cito_rating_1"
         },
         {
@@ -648,8 +648,8 @@
           "kills": 9,
           "deaths": 12,
           "assists": 2,
-          "adr": null,
-          "rating": 0.95,
+          "adr": 77.4,
+          "rating": 0.97,
           "ratingVersion": "cito_rating_1"
         }
       ],
