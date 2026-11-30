@@ -4238,6 +4238,11 @@
         "nextAt": 1796059108449,
         "done": true,
         "unavailableReason": null
+      },
+      "stats": {
+        "attempts": 0,
+        "nextAt": 0,
+        "done": false
       }
     }
   },
