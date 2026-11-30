@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T15:18:32.980Z",
+  "updatedAt": "2026-11-30T15:18:40.885Z",
   "matches": [
     {
       "id": "cs2-match-2400494",
@@ -333,7 +333,15 @@
       "format": "BO1",
       "status": "finished",
       "statusSource": "provider-confirmed",
-      "maps": [],
+      "maps": [
+        {
+          "id": "cs2-match-2400567-map-1",
+          "name": "Anubis",
+          "team1Score": 13,
+          "team2Score": 10,
+          "statsEligible": true
+        }
+      ],
       "players": [],
       "stage": "Swiss round 3",
       "observedAt": "2026-11-26T12:20:54.561Z",
