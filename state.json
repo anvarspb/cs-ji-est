@@ -3963,6 +3963,11 @@
         "nextAt": 1796016226961,
         "done": true,
         "unavailableReason": null
+      },
+      "stats": {
+        "attempts": 1,
+        "nextAt": 1796016226961,
+        "done": false
       }
     }
   },
