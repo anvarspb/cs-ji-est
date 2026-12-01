@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T06:48:36.746Z",
+  "updatedAt": "2026-12-01T06:48:44.698Z",
   "matches": [
     {
       "id": "cs2-match-2400499",
@@ -338,7 +338,15 @@
       "format": "BO1",
       "status": "finished",
       "statusSource": "provider-confirmed",
-      "maps": [],
+      "maps": [
+        {
+          "id": "cs2-match-2400568-map-1",
+          "name": "Dust2",
+          "team1Score": 8,
+          "team2Score": 13,
+          "statsEligible": true
+        }
+      ],
       "players": [],
       "stage": "Swiss round 3",
       "observedAt": "2026-11-26T12:20:54.561Z",
