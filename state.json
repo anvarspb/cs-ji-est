@@ -4219,6 +4219,13 @@
         "done": true,
         "unavailableReason": null
       }
+    },
+    "cs2-match-2400568": {
+      "maps": {
+        "attempts": 1,
+        "nextAt": 1796114906141,
+        "done": false
+      }
     }
   },
   "scheduleAt": "2026-12-01T06:48:26.141Z",
