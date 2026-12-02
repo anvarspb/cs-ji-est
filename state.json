@@ -3747,6 +3747,13 @@
         "done": true,
         "unavailableReason": null
       }
+    },
+    "cs2-match-2400566": {
+      "maps": {
+        "attempts": 1,
+        "nextAt": 1796192525463,
+        "done": false
+      }
     }
   },
   "scheduleAt": "2026-12-02T04:22:05.463Z",
