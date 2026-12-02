@@ -3766,6 +3766,11 @@
         "nextAt": 1796192525463,
         "done": true,
         "unavailableReason": null
+      },
+      "stats": {
+        "attempts": 0,
+        "nextAt": 0,
+        "done": false
       }
     }
   },
