@@ -253,7 +253,128 @@
           "statsEligible": true
         }
       ],
-      "players": [],
+      "players": [
+        {
+          "playerId": "cs2-player-23100",
+          "player": "C4LLM3SU3",
+          "teamId": "cs2-team-8840",
+          "mapId": "cs2-match-2400568-map-1",
+          "kills": 11,
+          "deaths": 14,
+          "assists": 6,
+          "adr": 71.8,
+          "rating": 0.97,
+          "ratingVersion": "cito_rating_1"
+        },
+        {
+          "playerId": "cs2-player-22922",
+          "player": "EmiliaQAQ",
+          "teamId": "cs2-team-8840",
+          "mapId": "cs2-match-2400568-map-1",
+          "kills": 13,
+          "deaths": 11,
+          "assists": 5,
+          "adr": 70.8,
+          "rating": 1.12,
+          "ratingVersion": "cito_rating_1"
+        },
+        {
+          "playerId": "cs2-player-20254",
+          "player": "Starry",
+          "teamId": "cs2-team-8840",
+          "mapId": "cs2-match-2400568-map-1",
+          "kills": 21,
+          "deaths": 15,
+          "assists": 3,
+          "adr": 107.2,
+          "rating": 1.24,
+          "ratingVersion": "cito_rating_1"
+        },
+        {
+          "playerId": "cs2-player-16551",
+          "player": "Westmelon",
+          "teamId": "cs2-team-8840",
+          "mapId": "cs2-match-2400568-map-1",
+          "kills": 16,
+          "deaths": 12,
+          "assists": 6,
+          "adr": 88,
+          "rating": 1.22,
+          "ratingVersion": "cito_rating_1"
+        },
+        {
+          "playerId": "cs2-player-18744",
+          "player": "z4KR",
+          "teamId": "cs2-team-8840",
+          "mapId": "cs2-match-2400568-map-1",
+          "kills": 16,
+          "deaths": 11,
+          "assists": 7,
+          "adr": 97.1,
+          "rating": 1.29,
+          "ratingVersion": "cito_rating_1"
+        },
+        {
+          "playerId": "cs2-player-17353",
+          "player": "Cxzi",
+          "teamId": "cs2-team-12257",
+          "mapId": "cs2-match-2400568-map-1",
+          "kills": 12,
+          "deaths": 20,
+          "assists": 3,
+          "adr": 67.5,
+          "rating": 0.69,
+          "ratingVersion": "cito_rating_1"
+        },
+        {
+          "playerId": "cs2-player-18838",
+          "player": "HexT",
+          "teamId": "cs2-team-12257",
+          "mapId": "cs2-match-2400568-map-1",
+          "kills": 13,
+          "deaths": 14,
+          "assists": 6,
+          "adr": 75.3,
+          "rating": 1.02,
+          "ratingVersion": "cito_rating_1"
+        },
+        {
+          "playerId": "cs2-player-20018",
+          "player": "fr3nd",
+          "teamId": "cs2-team-12257",
+          "mapId": "cs2-match-2400568-map-1",
+          "kills": 16,
+          "deaths": 14,
+          "assists": 2,
+          "adr": 85,
+          "rating": 1.05,
+          "ratingVersion": "cito_rating_1"
+        },
+        {
+          "playerId": "cs2-player-8311",
+          "player": "nEMANHA",
+          "teamId": "cs2-team-12257",
+          "mapId": "cs2-match-2400568-map-1",
+          "kills": 7,
+          "deaths": 16,
+          "assists": 6,
+          "adr": 63,
+          "rating": 0.76,
+          "ratingVersion": "cito_rating_1"
+        },
+        {
+          "playerId": "cs2-player-17378",
+          "player": "reck",
+          "teamId": "cs2-team-12257",
+          "mapId": "cs2-match-2400568-map-1",
+          "kills": 14,
+          "deaths": 14,
+          "assists": 3,
+          "adr": 76.5,
+          "rating": 1,
+          "ratingVersion": "cito_rating_1"
+        }
+      ],
       "stage": "Swiss round 3",
       "observedAt": "2026-11-26T12:20:54.561Z",
       "finishedAt": "2026-11-25T07:52:02.853Z",
@@ -3623,17 +3744,18 @@
       "stats": {
         "attempts": 1,
         "nextAt": 1796192525463,
-        "done": false
+        "done": true,
+        "unavailableReason": null
       }
     }
   },
   "scheduleAt": "2026-12-02T04:22:05.463Z",
   "recentAt": "2026-11-26T12:20:54.561Z",
   "backoffUntil": 0,
-  "providerUsed": 86,
+  "providerUsed": 87,
   "providerReset": 1797265087890,
   "warnings": [
     "Источник ограничивает список результатов: часть матчей за последние 7 дней может отсутствовать."
   ],
-  "updatedAt": "2026-12-02T04:22:09.292Z"
+  "updatedAt": "2026-12-02T04:22:17.383Z"
 }
