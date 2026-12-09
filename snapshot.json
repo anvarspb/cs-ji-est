@@ -4,7 +4,7 @@
   "matches": [],
   "tournaments": [],
   "source": "Cito API",
-  "requests30d": 96,
+  "requests30d": 97,
   "budgetLimit": 450,
   "warnings": [
     "Источник ограничивает список результатов: часть матчей за последние 7 дней может отсутствовать."
