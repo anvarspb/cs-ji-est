@@ -4,22 +4,6 @@
   "tournaments": [],
   "requests": [
     {
-      "at": "2026-11-15T17:41:25.171Z",
-      "kind": "results"
-    },
-    {
-      "at": "2026-11-15T17:41:32.423Z",
-      "kind": "maps"
-    },
-    {
-      "at": "2026-11-15T17:41:39.683Z",
-      "kind": "stats"
-    },
-    {
-      "at": "2026-11-15T22:47:05.787Z",
-      "kind": "schedule"
-    },
-    {
       "at": "2026-11-16T11:06:20.713Z",
       "kind": "schedule"
     },
@@ -333,7 +317,7 @@
     }
   ],
   "jobs": {},
-  "scheduleAt": "2026-12-15T12:38:28.607Z",
+  "scheduleAt": "2026-12-16T06:31:20.352Z",
   "recentAt": "2026-11-26T12:20:54.561Z",
   "backoffUntil": 0,
   "providerUsed": 1,
