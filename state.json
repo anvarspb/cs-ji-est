@@ -4,10 +4,6 @@
   "tournaments": [],
   "requests": [
     {
-      "at": "2026-11-19T03:21:10.816Z",
-      "kind": "schedule"
-    },
-    {
       "at": "2026-11-19T21:28:14.811Z",
       "kind": "schedule"
     },
@@ -321,7 +317,7 @@
     }
   ],
   "jobs": {},
-  "scheduleAt": "2026-12-18T14:59:40.918Z",
+  "scheduleAt": "2026-12-19T05:01:02.856Z",
   "recentAt": "2026-11-26T12:20:54.561Z",
   "backoffUntil": 0,
   "providerUsed": 6,
