@@ -4,10 +4,6 @@
   "tournaments": [],
   "requests": [
     {
-      "at": "2026-11-19T21:28:14.811Z",
-      "kind": "schedule"
-    },
-    {
       "at": "2026-11-20T11:28:26.067Z",
       "kind": "schedule"
     },
